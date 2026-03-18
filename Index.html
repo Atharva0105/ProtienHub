@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protein Hub | AI Nutrition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">Protein <span>Hub</span></div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#ai-tool">AI Calculator</a></li>
+            <li><a href="#">Products</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-text">
+            <h1>Smart Supplementation</h1>
+            <p>The "AI for All" project bringing precision nutrition to everyone.</p>
+            <a href="#ai-tool" class="cta-btn">Try AI Guide</a>
+        </div>
+    </header>
+
+    <section class="calculator-section" id="ai-tool">
+        <div class="container">
+            <h2>AI Dosage Recommender</h2>
+            <p>Enter your details and let our algorithm calculate your ideal whey intake.</p>
+            
+            <div class="calc-card">
+                <input type="number" id="weight" placeholder="Weight (kg)">
+                <select id="goal">
+                    <option value="maintenance">Maintenance</option>
+                    <option value="muscle">Muscle Gain</option>
+                    <option value="fatloss">Fat Loss</option>
+                </select>
+                <button onclick="calculateProtein()">Generate AI Report</button>
+                
+                <div id="result" class="result-box">
+                    Your recommendation will appear here.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
